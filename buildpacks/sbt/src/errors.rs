@@ -29,7 +29,7 @@ pub(crate) fn log_user_errors(error: SbtBuildpackError) {
         SbtBuildpackError::SbtGlobalLayerError(SbtGlobalLayerError::CouldNotWritePlugin(error)) => {
             shared::log::log_please_try_again_error(
                 "Unexpected I/O error",
-                "An unexpected error occurred while attempting write the Heroku plugin for sbt.",
+                "An unexpected error occurred while attempting to write the Heroku plugin for sbt.",
                 error,
             );
         }
